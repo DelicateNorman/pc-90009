@@ -1,0 +1,24 @@
+physical.py
+q s beta n (1/2, 1/4, 1/2, 10) M 10394726620739 lengths (2, 3, 4, 7)
+  physical stability, both end Grams, coefficient: exact pass
+  single diagonal rotation rejected at all lengths tested
+  transposed variant stable? [False, False, False, False]
+q s beta n (1/4, 1/10, 3/4, 8) M 48116201895860 lengths (2, 3, 4, 7)
+  physical stability, both end Grams, coefficient: exact pass
+  single diagonal rotation rejected at all lengths tested
+  transposed variant stable? [False, False, False, False]
+q s beta n (1/5, 7/10, 3/5, 40) M 149258892618921348 lengths (2, 3, 4, 7)
+  physical stability, both end Grams, coefficient: exact pass
+  single diagonal rotation rejected at all lengths tested
+  transposed variant stable? [False, False, False, False]
+
+bounds.py
+separation term [2.854198947920463539907e-28 +/- 4.66e-51]
+20 Arb checks (768 bits), 156 exact margins, 624 rejected mutations
+5 excluded parameter boundaries rejected
+
+witness.py
+radius separator 30901699437494742410229341717/50000000000000000000000000000
+two-mode radial slack times 10^29 in 18 to 19
+three-mode polynomial times 10^29 in 1 to 2
+strict comparison certified with rational arithmetic
